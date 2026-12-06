@@ -1,0 +1,20 @@
+{
+  "name": "posebusters",
+  "package": "posebusters",
+  "version": "1.0.0",
+  "title": "مكتبة posebusters — مكتبة posebusters للغة APL للغة APL",
+  "description": "مكتبة posebusters للغة APL. كلمات عربية للغة APL تلف حزمة posebusters.",
+  "entry": "posebusters_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "posebusters"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "posebusters"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-posebusters"
+}
